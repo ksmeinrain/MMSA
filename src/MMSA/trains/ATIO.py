@@ -25,6 +25,7 @@ class ATIO():
             'mmim': MMIM,
             'cenet':CENET,
             'almt': ALMT,
+            'tg_haf': TG_HAF,
             # multi-task
             'mtfn': MTFN,
             'mlmf': MLMF,

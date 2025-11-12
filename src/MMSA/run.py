@@ -25,7 +25,7 @@ os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:2" # This is crucial for reproduc
 
 SUPPORTED_MODELS = [
     'LF_DNN', 'EF_LSTM', 'TFN', 'LMF', 'MFN', 'Graph_MFN', 'MFM',
-    'MulT', 'MISA', 'BERT_MAG', 'MLF_DNN', 'MTFN', 'MLMF', 'Self_MM', 'MMIM'
+    'MulT', 'MISA', 'BERT_MAG', 'MLF_DNN', 'MTFN', 'MLMF', 'Self_MM', 'MMIM', 'TG_HAF'
 ]
 SUPPORTED_DATASETS = ['MOSI', 'MOSEI', 'SIMS']
 

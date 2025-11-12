@@ -107,6 +107,12 @@
       "paper_url": "https://aclanthology.org/2023.emnlp-main.49",
       "citation": "",
       "description": "Multi-task Multimodal Learning Framework for ALMT."
+    },
+    "TG_HAF": {
+      "title": "Text-Guided Hierarchical Adaptive Fusion for Multimodal Sentiment Analysis",
+      "paper_url": "https://github.com/ksmeinrain/MMSA",
+      "citation": "Internal technical report, 2024.",
+      "description": "Combines text-guided refinement with hierarchical gated fusion to improve robustness under noisy or missing modalities."
     }
   },
   "datasets": {
