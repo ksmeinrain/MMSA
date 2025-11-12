@@ -12,3 +12,4 @@ from .MMIM import MMIM
 from .MCTN import MCTN
 from .CENET import CENET
 from .ALMT import ALMT
+from .TG_HAF import TG_HAF
